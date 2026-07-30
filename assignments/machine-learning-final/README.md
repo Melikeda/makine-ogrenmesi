@@ -1,5 +1,7 @@
 # Makine Öğrenmesi Final Projesi — Uçtan Uca Müşteri Ayrılma Tahmini
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/makine-ogrenmesi/blob/main/assignments/machine-learning-final/machine_learning_final.ipynb)
+
 **Türkiye Yapay Zeka Akademisi — Makine Öğrenmesi Final Ödevi**
 
 Bu proje, Türkiye Yapay Zeka Akademisi Makine Öğrenmesi dersi kapsamında hazırlanmış **final ödev** çalışmasıdır.
@@ -200,6 +202,12 @@ pip install -r assignments/machine-learning-final/requirements.txt
 ```
 
 ## Çalıştırma
+
+**Google Colab:**
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/makine-ogrenmesi/blob/main/assignments/machine-learning-final/machine_learning_final.ipynb)
+
+**Yerel:**
 
 Proje kök dizininden:
 

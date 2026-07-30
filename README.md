@@ -1,6 +1,7 @@
 # Makine Öğrenmesi — Kişisel Öğrenme Deposu
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![pandas](https://img.shields.io/badge/pandas-3.0-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-2.4-013243?logo=numpy&logoColor=white)](https://numpy.org/)
@@ -103,10 +104,10 @@ makine-ogrenmesi/
 
 ## Öne Çıkan Çalışmalar
 
-| Çalışma | Açıklama | Bağlantı |
-|---------|----------|----------|
-| Ara Ödev | Temel ML pipeline — churn tahmini | [`machine-learning-midterm/`](assignments/machine-learning-midterm/) |
-| Final Ödev | CV, hiperparametre tuning, açıklanabilirlik | [`machine-learning-final/`](assignments/machine-learning-final/) |
+| Çalışma | Açıklama | Colab | Bağlantı |
+|---------|----------|-------|----------|
+| Ara Ödev | Temel ML pipeline — churn tahmini | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/makine-ogrenmesi/blob/main/assignments/machine-learning-midterm/churn_prediction.ipynb) | [`machine-learning-midterm/`](assignments/machine-learning-midterm/) |
+| Final Ödev | CV, hiperparametre tuning, açıklanabilirlik | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/makine-ogrenmesi/blob/main/assignments/machine-learning-final/machine_learning_final.ipynb) | [`machine-learning-final/`](assignments/machine-learning-final/) |
 | Öğrenme Yol Haritası | Konu bazlı ilerleme planı | [`docs/learning-roadmap.md`](docs/learning-roadmap.md) |
 | İlerleme Takibi | Tamamlanan modüller ve ödevler | [`docs/progress.md`](docs/progress.md) |
 

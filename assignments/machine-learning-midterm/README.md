@@ -1,5 +1,7 @@
 # Müşteri Ayrılma Tahmini — Makine Öğrenmesi Ara Ödevi
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/makine-ogrenmesi/blob/main/assignments/machine-learning-midterm/churn_prediction.ipynb)
+
 **Türkiye Yapay Zeka Akademisi — Makine Öğrenmesi Ara Ödevi**
 
 Bu proje, Türkiye Yapay Zeka Akademisi Makine Öğrenmesi dersi kapsamında hazırlanmış ara ödev çalışmasıdır.
@@ -115,6 +117,12 @@ pip install -r requirements.txt
 ```
 
 ## Çalıştırma
+
+**Google Colab:**
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/makine-ogrenmesi/blob/main/assignments/machine-learning-midterm/churn_prediction.ipynb)
+
+**Yerel:**
 
 Proje kök dizininden:
 
