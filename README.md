@@ -5,6 +5,7 @@
 [![pandas](https://img.shields.io/badge/pandas-3.0-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-2.4-013243?logo=numpy&logoColor=white)](https://numpy.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-3.11-11557C)](https://matplotlib.org/)
+[![Seaborn](https://img.shields.io/badge/Seaborn-0.13-4C72B0)](https://seaborn.pydata.org/)
 [![Last Commit](https://img.shields.io/github/last-commit/Melikeda/makine-ogrenmesi)](https://github.com/Melikeda/makine-ogrenmesi/commits/main)
 
 > Türkiye Yapay Zeka Akademisi Makine Öğrenmesi eğitim sürecindeki uygulamalarımı, notlarımı ve projelerimi belgelediğim kişisel çalışma deposu.
@@ -66,6 +67,8 @@ makine-ogrenmesi/
 │
 ├── notes/                      # Kişisel ders notları
 ├── assignments/                # Ödevler
+│   ├── machine-learning-midterm/   # Ara ödev — churn tahmini
+│   └── machine-learning-final/     # Final ödev — uçtan uca ML projesi
 ├── projects/                   # Bağımsız projeler
 ├── experiments/                # Hızlı denemeler
 ├── docs/                       # Dokümantasyon
@@ -97,6 +100,15 @@ makine-ogrenmesi/
 - Model değerlendirme: Cross-validation, classification metrics
 - Hiperparametre optimizasyonu: Grid Search, Random Search
 - Model açıklanabilirliği: LIME, SHAP
+
+## Öne Çıkan Çalışmalar
+
+| Çalışma | Açıklama | Bağlantı |
+|---------|----------|----------|
+| Ara Ödev | Temel ML pipeline — churn tahmini | [`machine-learning-midterm/`](assignments/machine-learning-midterm/) |
+| Final Ödev | CV, hiperparametre tuning, açıklanabilirlik | [`machine-learning-final/`](assignments/machine-learning-final/) |
+| Öğrenme Yol Haritası | Konu bazlı ilerleme planı | [`docs/learning-roadmap.md`](docs/learning-roadmap.md) |
+| İlerleme Takibi | Tamamlanan modüller ve ödevler | [`docs/progress.md`](docs/progress.md) |
 
 ## Ödevler
 
