@@ -66,6 +66,12 @@ Son güncelleme: 2026-07-30
   - Modeller: Logistic Regression, KNN, Decision Tree
   - Test F1-score: 0.5926 (Logistic Regression)
 
+- [x] **Final Ödev:** Uçtan Uca Müşteri Ayrılma Tahmini
+  - Klasör: [`assignments/machine-learning-final/`](../assignments/machine-learning-final/)
+  - Modeller: Logistic Regression, KNN, Decision Tree, Random Forest
+  - Seçilen model: Decision Tree (GridSearchCV)
+  - Test F1-score: 0.5294, ROC-AUC: 0.7074
+
 ---
 
 ## Projeler

@@ -103,8 +103,25 @@ makine-ogrenmesi/
 | Ödev | Klasör | Durum |
 |------|--------|-------|
 | Makine Öğrenmesi Ara Ödev — Müşteri Ayrılma Tahmini | [`assignments/machine-learning-midterm/`](assignments/machine-learning-midterm/) | Tamamlandı |
+| Makine Öğrenmesi Final Ödev — Uçtan Uca ML Projesi | [`assignments/machine-learning-final/`](assignments/machine-learning-final/) | Tamamlandı |
 
-Ara ödev; sentetik müşteri verisi üzerinde uçtan uca ML pipeline (ön işleme, model karşılaştırması, test değerlendirmesi) içerir.
+Ara ödev; sentetik müşteri verisi üzerinde temel ML pipeline (ön işleme, model karşılaştırması, test değerlendirmesi) içerir.
+
+## Final Ödevi
+
+**Konu:** Uçtan Uca Müşteri Ayrılma Tahmini (İkili Sınıflandırma)
+
+| Özellik | Detay |
+|---------|-------|
+| **Problem** | Müşteri ayrılma (`churn`) tahmini |
+| **Modeller** | Logistic Regression, KNN, Decision Tree, Random Forest |
+| **Kapsam** | Aykırı değer analizi, öznitelik seçimi, çapraz doğrulama, hiperparametre ayarlama, açıklanabilirlik |
+| **Klasör** | [`assignments/machine-learning-final/`](assignments/machine-learning-final/) |
+
+```bash
+pip install -r assignments/machine-learning-final/requirements.txt
+python assignments/machine-learning-final/machine_learning_final.py
+```
 
 ## Projeler
 

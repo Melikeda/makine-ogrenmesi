@@ -4,9 +4,10 @@ Bu klasör, Türkiye Yapay Zeka Akademisi Makine Öğrenmesi eğitimi kapsamınd
 
 ## Mevcut Ödevler
 
-| Ödev | Klasör | Branch | Durum |
-|------|--------|--------|-------|
+| Ödev | Klasör | Durum |
+|------|--------|-------|
 | Ara Ödev — Müşteri Ayrılma Tahmini | [`machine-learning-midterm/`](machine-learning-midterm/) | Tamamlandı |
+| Final Ödev — Uçtan Uca ML Projesi | [`machine-learning-final/`](machine-learning-final/) | Tamamlandı |
 
 ## Ödev Yapısı
 
