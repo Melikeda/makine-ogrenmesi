@@ -83,7 +83,7 @@ Bu doküman, Türkiye Yapay Zeka Akademisi Makine Öğrenmesi eğitim sürecinde
 
 ## Faz 9 — Ödevler ve Projeler
 
-- [x] Ara Ödev: Müşteri Ayrılma Tahmini (`feature/makine-ogrenmesi-ara-odev`)
+- [x] Ara Ödev: Müşteri Ayrılma Tahmini ([`assignments/machine-learning-midterm/`](../assignments/machine-learning-midterm/))
 - [ ] Final projesi
 - [ ] Bağımsız portföy projesi (`projects/`)
 

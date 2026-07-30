@@ -62,8 +62,7 @@ Son güncelleme: 2026-07-30
 ## Ödevler
 
 - [x] **Ara Ödev:** Müşteri Ayrılma Tahmini
-  - Branch: `feature/makine-ogrenmesi-ara-odev`
-  - Klasör: `assignments/machine-learning-midterm/`
+  - Klasör: [`assignments/machine-learning-midterm/`](../assignments/machine-learning-midterm/)
   - Modeller: Logistic Regression, KNN, Decision Tree
   - Test F1-score: 0.5926 (Logistic Regression)
 

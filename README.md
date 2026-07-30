@@ -102,7 +102,7 @@ makine-ogrenmesi/
 
 | Ödev | Klasör | Durum |
 |------|--------|-------|
-| Makine Öğrenmesi Ara Ödev — Müşteri Ayrılma Tahmini | [machine-learning-midterm](https://github.com/Melikeda/makine-ogrenmesi/tree/feature/makine-ogrenmesi-ara-odev/assignments/machine-learning-midterm) | `feature/makine-ogrenmesi-ara-odev` branch'inde |
+| Makine Öğrenmesi Ara Ödev — Müşteri Ayrılma Tahmini | [`assignments/machine-learning-midterm/`](assignments/machine-learning-midterm/) | Tamamlandı |
 
 Ara ödev; sentetik müşteri verisi üzerinde uçtan uca ML pipeline (ön işleme, model karşılaştırması, test değerlendirmesi) içerir.
 
@@ -139,10 +139,9 @@ cd 3_supervised_learning
 python knn.py
 ```
 
-Ödev çalıştırma (`feature/makine-ogrenmesi-ara-odev` branch'inde):
+Ödev çalıştırma:
 
 ```bash
-git checkout feature/makine-ogrenmesi-ara-odev
 pip install -r assignments/machine-learning-midterm/requirements.txt
 python assignments/machine-learning-midterm/churn_prediction.py
 ```

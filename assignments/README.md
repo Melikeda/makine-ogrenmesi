@@ -6,7 +6,7 @@ Bu klasör, Türkiye Yapay Zeka Akademisi Makine Öğrenmesi eğitimi kapsamınd
 
 | Ödev | Klasör | Branch | Durum |
 |------|--------|--------|-------|
-| Ara Ödev — Müşteri Ayrılma Tahmini | [machine-learning-midterm](https://github.com/Melikeda/makine-ogrenmesi/tree/feature/makine-ogrenmesi-ara-odev/assignments/machine-learning-midterm) | `feature/makine-ogrenmesi-ara-odev` | Tamamlandı |
+| Ara Ödev — Müşteri Ayrılma Tahmini | [`machine-learning-midterm/`](machine-learning-midterm/) | Tamamlandı |
 
 ## Ödev Yapısı
 
