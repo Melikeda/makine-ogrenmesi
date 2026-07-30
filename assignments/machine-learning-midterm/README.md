@@ -4,13 +4,62 @@
 
 **Türkiye Yapay Zeka Akademisi — Makine Öğrenmesi Ara Ödevi**
 
-Bu proje, Türkiye Yapay Zeka Akademisi Makine Öğrenmesi dersi kapsamında hazırlanmış ara ödev çalışmasıdır.
+**Konu:** Müşteri Ayrılma Tahmini ile Temel Makine Öğrenmesi Akışı
 
 ---
 
 ## Projenin Amacı
 
-Sentetik müşteri verisi üzerinde temel bir makine öğrenmesi akışını uçtan uca uygulamak: veri inceleme, ön işleme, model eğitimi, doğrulama karşılaştırması ve test değerlendirmesi.
+Derste işlenen temel makine öğrenmesi akışını müşteri ayrılma (`churn`) sınıflandırma problemi üzerinde uygulamak: veri okuma, ön işleme, öznitelik üretme, train-validation-test bölme, model eğitimi ve sınıflandırma metrikleriyle değerlendirme.
+
+## Nasıl Çalıştırılır
+
+```bash
+pip install -r requirements.txt
+python churn_prediction.py
+```
+
+Proje kök dizininden:
+
+```bash
+pip install -r assignments/machine-learning-midterm/requirements.txt
+python assignments/machine-learning-midterm/churn_prediction.py
+```
+
+**Google Colab:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/makine-ogrenmesi/blob/main/assignments/machine-learning-midterm/churn_prediction.ipynb)
+
+## Kısa Sonuç Yorumu
+
+Validation aşamasında **Logistic Regression** en yüksek F1-score (0.5833) ile seçildi. Test setinde Accuracy %72.5, F1-score 0.5926 elde edildi. Logistic Regression, sentetik verideki doğrusal churn ilişkilerini yakalamada KNN ve Decision Tree'e göre daha tutarlı performans göstermiştir. Sonuçlar sentetik veriye dayalı olduğundan temkinli yorumlanmalıdır.
+
+---
+
+## Ödev Gereksinimleri Uyumluluk
+
+| Gereksinim | Durum |
+|------------|-------|
+| Python dosyası + docstring (amaç, kütüphaneler, çalıştırma) | Tamamlandı |
+| CSV veri seti (≥100 satır, churn hedef değişkeni) | 200 satır |
+| İlk satırlar, boyut, hedef dağılımı inceleme | Tamamlandı |
+| Eksik değer kontrolü ve doldurma | Pipeline içinde |
+| Kategorik encoding (One-Hot) | Tamamlandı |
+| Sayısal ölçekleme (StandardScaler) | Tamamlandı |
+| En az 1 öznitelik üretimi | 3 öznitelik |
+| Train / validation / test + stratify | %60 / %20 / %20 |
+| En az 2 model (LR + KNN) | LR, KNN + DT (bonus) |
+| Validation karşılaştırması + test değerlendirmesi | Tamamlandı |
+| Confusion matrix, accuracy, precision, recall, F1 | Tamamlandı |
+| Kod sonunda kısa yorum | Tamamlandı |
+| requirements.txt + README.md | Tamamlandı |
+
+## Teslim Bilgisi
+
+- **Repository:** https://github.com/Melikeda/makine-ogrenmesi
+- **Ödev klasörü:** `assignments/machine-learning-midterm/`
+- **E-posta:** info@turkiyeyapayzekaakademisi.com
+- **Mail konusu:** `Makine Öğrenmesi Ara Ödev – Ad Soyad`
+
+---
 
 ## Problem Tanımı
 
@@ -116,20 +165,6 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## Çalıştırma
-
-**Google Colab:**
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Melikeda/makine-ogrenmesi/blob/main/assignments/machine-learning-midterm/churn_prediction.ipynb)
-
-**Yerel:**
-
-Proje kök dizininden:
-
-```bash
-python assignments/machine-learning-midterm/churn_prediction.py
-```
-
 ## Örnek Çıktı
 
 ### Validation model karşılaştırması
@@ -160,12 +195,6 @@ python assignments/machine-learning-midterm/churn_prediction.py
 
 - 0 = Kalır, 1 = Ayrılır
 - Satır: gerçek sınıf, Sütun: tahmin edilen sınıf
-
-## Kısa Sonuç Yorumu
-
-Validation aşamasında Logistic Regression ve K-Nearest Neighbors eşit F1-score (0.5833) elde etmiş; eşitlik kriterlerine göre Logistic Regression seçilmiştir. Decision Tree validation'da belirgin şekilde geride kalmıştır (F1: 0.2727).
-
-Test setinde Logistic Regression Accuracy %72.5, F1-score 0.5926 ile makul bir performans göstermiştir. Precision (0.62), recall'dan (0.57) biraz yüksek; yanlış alarm oranı nispeten düşük olabilir. Sonuçlar sentetik veriye dayalı olduğundan gerçek dünya performansı için temkinli yorumlanmalıdır.
 
 ## Kaynak ve Eğitim Bilgisi
 

@@ -1,10 +1,15 @@
 """
 Müşteri Ayrılma Tahmini - Makine Öğrenmesi Ara Ödevi
 
+Türkiye Yapay Zeka Akademisi — Makine Öğrenmesi Ara Ödevi
+Konu: Müşteri Ayrılma Tahmini ile Temel Makine Öğrenmesi Akışı
+
 Amaç:
-    Bu modül, sentetik müşteri verisi üzerinde temel bir makine öğrenmesi
-    akışını uçtan uca uygular. Veri inceleme, ön işleme, model eğitimi,
-    doğrulama karşılaştırması ve test değerlendirmesi adımlarını içerir.
+    Derste işlenen temel makine öğrenmesi akışını müşteri ayrılma (churn)
+    sınıflandırma problemi üzerinde uygulamak. Veri okuma, ön işleme,
+    öznitelik üretme, train-validation-test bölme, model eğitimi ve
+    sınıflandırma metrikleriyle değerlendirme adımlarını tek dosyada
+    gerçekleştirmek.
 
 Kullanılan temel kütüphaneler:
     - pandas: veri okuma ve manipülasyon
@@ -12,16 +17,19 @@ Kullanılan temel kütüphaneler:
     - scikit-learn: ön işleme, modelleme ve metrik hesaplama
     - matplotlib: confusion matrix görselleştirme
 
-Nasıl çalıştırılır:
-    python assignments/machine-learning-midterm/churn_prediction.py
+Çalıştırma adımları:
+    1. Gerekli kütüphaneleri yükleyin: pip install -r requirements.txt
+    2. Scripti çalıştırın: python churn_prediction.py
+    3. Konsolda veri inceleme, model karşılaştırması ve test sonuçlarını inceleyin
+    4. confusion_matrix.png dosyası otomatik oluşturulur
 
 Oluşturulan çıktılar:
-    - Konsol: veri özeti, model karşılaştırması, test metrikleri, sonuç yorumu
-    - Dosya: assignments/machine-learning-midterm/confusion_matrix.png
+    - Konsol: veri özeti, validation karşılaştırması, test metrikleri, sonuç yorumu
+    - Dosya: confusion_matrix.png
 
 Not:
     Veri seti eğitim amaçlı sentetik olarak üretilmiştir; gerçek müşteri
-    verisi değildir.
+    verisi değildir. Hedef: churn (0 = kalır, 1 = ayrılır).
 """
 
 from pathlib import Path
